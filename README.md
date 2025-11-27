@@ -3,28 +3,28 @@ um bot brasileiro com integração a IA, utilizado para calcular seus gastos, lh
 
 # comandos para executar; 
 
-pkg update && pkg upgrade -y
+$ pkg update && pkg upgrade -y
 
-pkg install nodejs-lts -y
+$ pkg install nodejs-lts -y
 
-pkg install git -y
+$ pkg install git -y
 
-pkg install chromium -y
+$ pkg install chromium -y
 
-git clone https://github.com/MarcosSouzavin/bot-whatsapp-BR
-cd bot-whatsapp-BR
+$ git clone https://github.com/MarcosSouzavin/bot-whatsapp-BR
+$ cd bot-whatsapp-BR
 
 # Instale as dependências;
 
-npm install
+$ npm install
 
 # crie o .env; 
 
-nano .env
+$ nano .env
 
 # para rodar; 
 
-node index.js
+$ node index.js
 
 
 # lembre-se de baixar e utilizar o LMstudio.
